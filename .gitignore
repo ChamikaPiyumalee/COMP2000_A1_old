@@ -1,0 +1,23 @@
+# CIFAR-10 dataset
+data/*
+!data/.gitkeep
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Model files and checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
